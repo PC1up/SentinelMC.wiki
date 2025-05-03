@@ -1,4 +1,4 @@
-| Command                                                    | Permission                    | Module |
+| **Command**                                                    | **Permission**                    | **Module** |
 |------------------------------------------------------------|-------------------------------|--------|
 | /ban [player] [reason] (--note [note ...])                 | sentinelmc.command.ban        | Ban    |
 | /unban [player] (reason)                                   | sentinelmc.command.unban      | Ban    |
@@ -21,3 +21,15 @@
 | /vanish                                                    | sentinelmc.command.vanish     | Misc   |
 | /spectate [player]                                         | sentinelmc.command.spectate   | Misc   |
 | /staffchat [message]                                       | sentinelmc.command.staffchat  | Misc   |
+
+***
+| **Permission**          | **Description**                             |
+|-------------------------|---------------------------------------------|
+| sentinelmc.see-vanished | See vanished staff members                  |
+| sentinelmc.ban.exempt   | Exempt from bans (Console can still ban!)   |
+| sentinelmc.mute.exewmpt | Exempt from mutes (Console can still mute!) |
+| sentinelmc.staffchat    | See staff chat                              |
+| bansystem.notify        | See ban messages                            |
+| mutesystem.notify       | See mute messages                           |
+| warnsystem.notify       | See warn messages                           |
+| reportsystem.notify     | See report notifications                    |
