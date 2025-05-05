@@ -21,6 +21,7 @@
 | /vanish                                                    | sentinelmc.command.vanish     | Misc   |
 | /spectate [player]                                         | sentinelmc.command.spectate   | Misc   |
 | /staffchat [message]                                       | sentinelmc.command.staffchat  | Misc   |
+| /punish [player] [template]                                | sentinelmc.command.punish     | None   |
 
 ***
 | **Permission**          | **Description**                             |
